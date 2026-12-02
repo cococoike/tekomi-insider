@@ -104,4 +104,4 @@
 ## 未了・アイデア
 - 別ゲーム「**ito（イト）**」構想あり（定番モード・紺×シルバー・てこみん色替え・タイトル「てこみのito」）。同じ基盤（ロビーのゲーム切替に足す）で作れる
 - 本番の `HOST_KEY` は "tekomi" で推測されやすい。気になるなら変更（App.jsx）
-- `public/tekomin/` の PNG は未使用（てこみんは SVG）。`public/icons.svg` は Vite テンプレの残骸
+- `public/tekomin/insider_image.png` はてこみんの設定画（元絵）。アプリでは使っていないが資料として残す（git には入れていない）
